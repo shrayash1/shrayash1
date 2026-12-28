@@ -1,4 +1,4 @@
-<a href="https://shrayash.com.np"><img src="assets/banner.svg" width="100%" alt="Namaste, I'm Shrayash Pradhan. Turning Ideas Into Digital Experiences. Software Engineer, Unity Game Developer and Team Lead."></a>
+<a href="https://shrayash.com.np"><img src="banner.svg" width="100%" alt="Namaste, I'm Shrayash Pradhan. Turning Ideas Into Digital Experiences. Software Engineer, Unity Game Developer and Team Lead."></a>
 
 <p align="center">
   <a href="https://shrayash.com.np"><img src="https://img.shields.io/badge/Portfolio-ff6b5a?style=for-the-badge" alt="Portfolio"></a>

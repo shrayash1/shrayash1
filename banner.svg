@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Namaste, I'm Shrayash Pradhan. Turning Ideas Into Digital Experiences.">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12254f"/><stop offset=".34" stop-color="#b0426a"/><stop offset=".6" stop-color="#f0645a"/><stop offset=".78" stop-color="#ffb35c"/><stop offset="1" stop-color="#ffe0a0"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset=".3" stop-color="#17131a"/><stop offset=".55" stop-color="#17131a" stop-opacity=".75"/><stop offset=".8" stop-color="#17131a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3cf"/><stop offset=".45" stop-color="#ffd27a"/><stop offset="1" stop-color="#ffa94d"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="420" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="420" fill="url(#sky)"/>
+    <circle cx="920" cy="250" r="125" fill="url(#sun)"/>
+    <path d="M430 420 620 265 700 325 850 190 960 300 1110 215 1200 290V420Z" fill="#5a5285"/>
+    <path d="M850 190 818 219 836 213 850 228 866 213 884 223ZM1110 215 1086 229 1100 228 1112 238 1124 226 1136 236Z" fill="#fff3e6"/>
+    <path d="M400 420 560 340 660 385 780 300 920 395 1050 325 1200 390V420Z" fill="#26305c"/>
+    <rect width="1200" height="420" fill="url(#fade)"/>
+
+    <!-- prayer flags: blue, white, red, green, yellow -->
+    <path d="M0 22Q600 62 1200 22" fill="none" stroke="#fff3e6" stroke-opacity=".6" stroke-width="2"/>
+    <g>
+      <g fill="#2262c6"><path d="M20 24h26v34H20z"/><path d="M270 36h26v34h-26z"/><path d="M520 42h26v34h-26z"/><path d="M770 41h26v34h-26z"/><path d="M1020 34h26v34h-26z"/></g>
+      <g fill="#f5f1e6"><path d="M70 27h26v34H70z"/><path d="M320 38h26v34h-26z"/><path d="M570 42h26v34h-26z"/><path d="M820 40h26v34h-26z"/><path d="M1070 31h26v34h-26z"/></g>
+      <g fill="#d9282f"><path d="M120 29h26v34h-26z"/><path d="M370 40h26v34h-26z"/><path d="M620 42h26v34h-26z"/><path d="M870 39h26v34h-26z"/><path d="M1120 28h26v34h-26z"/></g>
+      <g fill="#2f9e44"><path d="M170 32h26v34h-26z"/><path d="M420 41h26v34h-26z"/><path d="M670 42h26v34h-26z"/><path d="M920 37h26v34h-26z"/><path d="M1170 25h26v34h-26z"/></g>
+      <g fill="#f4c20d"><path d="M220 34h26v34h-26z"/><path d="M470 42h26v34h-26z"/><path d="M720 42h26v34h-26z"/><path d="M970 36h26v34h-26z"/></g>
+    </g>
+
+    <g font-family="'Bricolage Grotesque','Segoe UI',system-ui,-apple-system,Helvetica,Arial,'Noto Sans Devanagari','Nirmala UI',sans-serif" fill="#fff3e6">
+      <text x="56" y="128" font-size="30" font-weight="600"><tspan fill="#ffd27a">नमस्ते</tspan> I'm Shrayash Pradhan</text>
+      <g font-size="62" font-weight="800" letter-spacing="-1">
+        <text x="54" y="202">Turning Ideas</text>
+        <text x="54" y="268">Into Digital</text>
+        <text x="54" y="334" fill="#ffd27a">Experiences.</text>
+      </g>
+      <text x="56" y="384" font-size="23" fill="#e2c9b8">Software Engineer · Unity Game Developer · Team Lead</text>
+    </g>
+  </g>
+</svg>
