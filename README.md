@@ -1,6 +1,8 @@
 <a href="https://shrayash.com.np"><img src="banner.svg" width="100%" alt="Namaste, I'm Shrayash Pradhan. Turning Ideas Into Digital Experiences. Software Engineer, Unity Game Developer and Team Lead."></a>
 
-<p align="center">I design, build and ship games and apps, and lead the teams that make them.<br><b>Open to software engineering and game development roles.</b></p>
+<h1 align="center">Hey 👋 What's Up?</h1>
+
+<p align="center">I'm a software engineer who designs, builds and ships mobile and web products for learning and play, and leads the teams that make them.<br><b>Open to software engineering and game development roles.</b></p>
 
 <div align="center">
   <a href="https://shrayash.com.np"><img src="https://img.shields.io/badge/Portfolio-ff6b5a?style=for-the-badge&logo=googlechrome&logoColor=white" height="28" alt="Portfolio"></a>
@@ -34,16 +36,69 @@
   <img src="https://skillicons.dev/icons?i=figma" height="44" alt="Figma">
 </div>
 
-## Selected work
+## 🎮 Player card
 
-- **[KidSage](https://play.google.com/store/apps/details?id=com.Darkmatter.kidsage)** · math learning game, 1,000+ downloads on Google Play ([App Store](https://apps.apple.com/us/app/kidsage/id6736458717))
-- **[The Journey](https://shrayash.com.np/world.html)** · my story as a 3D browser game, built with AI coding tools
-- **[Cut Log](https://github.com/shrayash1/Cut_Log)** · food and weight log with AI photo estimates, built with AI coding tools
-- **[Super World Saga](https://www.youtube.com/watch?v=6bCW7ueh8qU)** · my first published game, a 24-level platform runner
+| Class | Experience | Games built | Base |
+| :---: | :---: | :---: | :---: |
+| Software Engineer and Unity Game Developer | 2.5+ years | 15+ | Maryland, USA |
 
-## Background
+## 👾 Pac-Man vs. my contributions
 
-- **Experience:** 2.5+ years and 15+ games. Team Lead at DarkMatter Production and Danson Solutions, Developer at Neo Digital
-- **Education:** Master's in Software Design and Management, B.E. in Software Engineering (First Class Honors)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shrayash1/shrayash1/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shrayash1/shrayash1/output/pacman-contribution-graph.svg">
+  <img width="100%" alt="Pac-Man eating my GitHub contribution graph" src="https://raw.githubusercontent.com/shrayash1/shrayash1/output/pacman-contribution-graph.svg">
+</picture>
 
-<p align="center"><i>From Kathmandu to Maryland, still building.</i></p>
+## 📦 Game cartridges
+
+**KidSage** · [Google Play](https://play.google.com/store/apps/details?id=com.Darkmatter.kidsage) · [App Store](https://apps.apple.com/us/app/kidsage/id6736458717)
+Tashi, a friendly yeti, helps a village through shape and math quests. I built the quest, inventory and shop systems, animation, sound and UI/UX. 1,000+ downloads on Google Play.
+
+**KidSage Colorbook** · [Google Play](https://play.google.com/store/apps/details?id=com.Darkmatter.Colorbook) · [App Store](https://apps.apple.com/app/kidsage-colorbook/id6775496904)
+A coloring book for young children. I led its development and built the core mechanics.
+
+**The Journey** · [Play it](https://shrayash.com.np/world.html)
+My life so far as a 3D story game in eight chapters, played in the browser. TypeScript, React and three.js, built with AI coding tools.
+
+**Cut Log** · [Code](https://github.com/shrayash1/Cut_Log) · [Android](https://github.com/shrayash1/Cut_Log/releases/tag/apk-latest)
+A food and weight log where AI estimates calories and protein from a photo. Built with AI coding tools.
+
+**Super World Saga** · [Watch a playthrough](https://www.youtube.com/watch?v=6bCW7ueh8qU)
+My first published game: a platform runner with a jetpack and 24 levels.
+
+## 🗺️ Quest log
+
+**Level 3 · Game Developer and Team Lead**, DarkMatter Production, Mar to Dec 2024
+- Led KidSage Colorbook and trained interns
+
+**Level 2 · Game Developer and Team Lead**, Danson Solutions, Feb to Dec 2023
+- Shipped seven Unity games, including WebGL builds, and mentored interns
+
+**Level 1 · Game Developer**, Neo Digital, Jul 2022 to Feb 2023
+- Designed, built, tested and released four games on Google Play
+
+## 🧰 Inventory
+
+- **Game development:** Unity, Unreal Engine, gameplay systems, level design, animation, sound
+- **Multiplayer:** Photon, Netcode for GameObjects, Relay, Lobby
+- **Platforms:** iOS, Android, WebGL, desktop
+- **Tools and leadership:** Figma, Trello, Miro, team leadership, project management
+
+## 🏆 Achievements unlocked
+
+- 🎓 Master's in Software Design and Management, Washington University of Science and Technology
+- 🥇 B.E. in Software Engineering with First Class Honors, Nepal College of Information Technology
+- 🚀 Google for Startups, Startup School: Prompt to Prototype (Dec 2025)
+- 🏅 NCIT Expo on Technology 2019, project competition certificate
+
+## 📊 Stats
+
+<div align="center">
+  <img height="170" src="https://streak-stats.demolab.com?user=shrayash1&theme=dracula" alt="GitHub contribution streak">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shrayash1&theme=dracula" alt="GitHub stats">
+</div>
+
+<p align="center"><a href="https://shrayash.com.np/world.html"><b>▶ Press start: play my story</b></a><br><i>From Kathmandu to Maryland, still building.</i></p>
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:ffb347,55:ff6b5a,100:e8407e&section=footer">
