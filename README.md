@@ -52,19 +52,19 @@
 
 ## 📦 Game cartridges
 
-**KidSage** · [Google Play](https://play.google.com/store/apps/details?id=com.Darkmatter.kidsage) · [App Store](https://apps.apple.com/us/app/kidsage/id6736458717)
+**KidSage** · [Google Play](https://play.google.com/store/apps/details?id=com.Darkmatter.kidsage) · [App Store](https://apps.apple.com/us/app/kidsage/id6736458717)<br>
 Tashi, a friendly yeti, helps a village through shape and math quests. I built the quest, inventory and shop systems, animation, sound and UI/UX. 1,000+ downloads on Google Play.
 
-**KidSage Colorbook** · [Google Play](https://play.google.com/store/apps/details?id=com.Darkmatter.Colorbook) · [App Store](https://apps.apple.com/app/kidsage-colorbook/id6775496904)
+**KidSage Colorbook** · [Google Play](https://play.google.com/store/apps/details?id=com.Darkmatter.Colorbook) · [App Store](https://apps.apple.com/app/kidsage-colorbook/id6775496904)<br>
 A coloring book for young children. I led its development and built the core mechanics.
 
-**The Journey** · [Play it](https://shrayash.com.np/world.html)
+**The Journey** · [Play it](https://shrayash.com.np/world.html)<br>
 My life so far as a 3D story game in eight chapters, played in the browser. TypeScript, React and three.js, built with AI coding tools.
 
-**Cut Log** · [Code](https://github.com/shrayash1/Cut_Log) · [Android](https://github.com/shrayash1/Cut_Log/releases/tag/apk-latest)
+**Cut Log** · [Code](https://github.com/shrayash1/Cut_Log) · [Android](https://github.com/shrayash1/Cut_Log/releases/tag/apk-latest)<br>
 A food and weight log where AI estimates calories and protein from a photo. Built with AI coding tools.
 
-**Super World Saga** · [Watch a playthrough](https://www.youtube.com/watch?v=6bCW7ueh8qU)
+**Super World Saga** · [Watch a playthrough](https://www.youtube.com/watch?v=6bCW7ueh8qU)<br>
 My first published game: a platform runner with a jetpack and 24 levels.
 
 ## 🗺️ Quest log
